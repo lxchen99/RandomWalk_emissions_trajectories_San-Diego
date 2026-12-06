@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use, modify, or build upon this simulation code in your research, please cite both the associated paper and this GitHub repository."
+message: "If you use this software or simulation dataset in your research, please cite both the associated paper and this repository."
 title: "San Diego Dolphin Simulation"
 authors:
   - family-names: "Chen"
@@ -8,7 +8,6 @@ authors:
     given-names: "R."
 year: 2026
 url: "https://github.com/lxchen99/RandomWalk_emissions_trajectories_San-Diego"
-repository-code: "https://github.com/lxchen99/RandomWalk_emissions_trajectories_San-Diego"
 preferred-citation:
   type: article
   authors:
