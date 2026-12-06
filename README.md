@@ -1,6 +1,6 @@
 # San Diego Dolphin Simulation
 
-A multi-dolphin acoustic simulation using San Diego bathymetry. The program generates dolphin trajectories and emission locations, runs Bellhop3D propagation calculations, and exports bearing and DRTD features for subsequent source separation and evaluation.
+A multi-dolphin acoustic simulation using San Diego bathymetry (see https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:4970). The program generates dolphin trajectories and emission locations, runs Bellhop3D propagation calculations, and exports bearing and direct-reflection-time-difference (DRTD) features.
 
 ## How It Works
 
@@ -33,7 +33,7 @@ A **case** is one simulation realization: a motion scenario, a specified number 
 
 | Parameter | Setting |
 |---|---|
-| Bathymetry | San Diego, `assets/SD_3D_50x40.bty` |
+| Bathymetry | San Diego, `assets/SD_3D_50x40.bty`, (see https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:4970) |
 | Horizontal domain | x: 0-5.134 km; y: 0-4.432 km |
 | Number of dolphins | 2-9 |
 | Motion scenarios | Slow straight, slow turning, fast straight, fast turning, mixed |
@@ -69,7 +69,7 @@ After all shards finish:
 matlab -batch "run_sd_simulation('merge')"
 ```
 
-`prepare` saves the configuration, case manifest, and seeds. `run_shard` processes its assigned cases. `merge` summarizes completion and valid feature counts. Detailed launch, monitoring, and restart instructions are available in [SERVER_RUNBOOK_CN.md](SERVER_RUNBOOK_CN.md) (Chinese).
+`prepare` saves the configuration, case manifest, and seeds. `run_shard` processes its assigned cases. `merge` summarizes completion and valid feature counts.
 
 ## Main Outputs
 
@@ -79,7 +79,6 @@ matlab -batch "run_sd_simulation('merge')"
 - `feature_inventory.csv`: completion status and valid feature count for each case.
 - `logs/` and `shards/`: execution logs, emission progress, and shard completion status.
 
-An independent local reference program tested 2-9 dolphins with 220 real Bellhop calls and produced 205 valid reference observations. The production MATLAB end-to-end smoke test remains unverified because local MATLAB startup failed. The reference exports are not MATLAB tables. See [LOCAL_SMOKE_REPORT_CN.md](LOCAL_SMOKE_REPORT_CN.md) (Chinese) for the test scope and results.
 
 ## Reference
 
