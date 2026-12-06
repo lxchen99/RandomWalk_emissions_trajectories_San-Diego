@@ -1,5 +1,3 @@
-# RandomWalk_emissions_trajectories_San-Diego
-
 # San Diego Dolphin Simulation
 
 A multi-dolphin acoustic simulation using San Diego bathymetry. The program generates dolphin trajectories and emission locations, runs Bellhop3D propagation calculations, and exports bearing and DRTD features for subsequent source separation and evaluation.
